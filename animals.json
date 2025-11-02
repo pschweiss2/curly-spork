@@ -1,0 +1,130 @@
+[
+  {
+    "name": "African Elephant",
+    "type": "Mammal",
+    "habitat": "Savanna",
+    "description": "The African elephant is the largest land animal on Earth! They have big ears that help them stay cool in the hot African sun. These gentle giants are very smart and can remember things for many years.",
+    "photo": "https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=400&h=300&fit=crop",
+    "facts": [
+      "An elephant's trunk has over 40,000 muscles!",
+      "They can weigh as much as four cars put together",
+      "Baby elephants are called calves and they drink milk for 2 years"
+    ],
+    "diet": "Herbivore (plants, fruits, bark)",
+    "lifespan": "60-70 years",
+    "size": "8-13 feet tall",
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "name": "Emperor Penguin",
+    "type": "Bird",
+    "habitat": "Antarctica",
+    "description": "Emperor penguins are the tallest and heaviest penguins in the world! They live in the coldest place on Earth and can dive deeper underwater than any other bird. Daddy penguins take care of the eggs while mommy penguins hunt for fish.",
+    "photo": "https://images.unsplash.com/photo-1551986782-d0169b3f8fa7?w=400&h=300&fit=crop",
+    "facts": [
+      "They can hold their breath underwater for up to 22 minutes!",
+      "They huddle together in groups to stay warm",
+      "They can slide on their bellies to move faster on ice"
+    ],
+    "diet": "Carnivore (fish, squid, krill)",
+    "lifespan": "15-20 years",
+    "size": "3-4 feet tall",
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "name": "Red Panda",
+    "type": "Mammal",
+    "habitat": "Forest",
+    "description": "Red pandas are super cute and fluffy! They look like a mix between a raccoon and a bear. They love to eat bamboo and spend most of their time sleeping in trees. They're also called 'firefox' because of their red fur!",
+    "photo": "https://images.unsplash.com/photo-1459262838948-3e2de6c1ec80?w=400&h=300&fit=crop",
+    "facts": [
+      "They use their fluffy tail as a blanket when sleeping",
+      "They can stand on their hind legs when they feel threatened",
+      "They're about the size of a house cat"
+    ],
+    "diet": "Omnivore (mainly bamboo, fruits, insects)",
+    "lifespan": "8-10 years",
+    "size": "20-25 inches long",
+    "conservation_status": "Endangered"
+  },
+  {
+    "name": "Blue Whale",
+    "type": "Mammal",
+    "habitat": "Ocean",
+    "description": "Blue whales are the biggest animals that have ever lived on Earth - even bigger than dinosaurs! Their hearts alone are as big as a small car. Despite being huge, they eat tiny shrimp-like creatures called krill.",
+    "photo": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=300&fit=crop",
+    "facts": [
+      "Their tongue can weigh as much as an elephant!",
+      "They can make sounds that travel hundreds of miles underwater",
+      "A baby blue whale drinks 150 gallons of milk every day"
+    ],
+    "diet": "Carnivore (krill, small fish)",
+    "lifespan": "80-90 years",
+    "size": "80-100 feet long",
+    "conservation_status": "Endangered"
+  },
+  {
+    "name": "Chameleon",
+    "type": "Reptile",
+    "habitat": "Forest",
+    "description": "Chameleons are amazing lizards that can change colors! They don't just change colors to hide - they also do it to show their feelings. Their eyes can move in different directions at the same time, and their tongues are super long and sticky.",
+    "photo": "https://images.unsplash.com/photo-1546026423-cc4642628d2b?w=400&h=300&fit=crop",
+    "facts": [
+      "Their tongue can be twice as long as their body!",
+      "They can see in almost every direction at once",
+      "Some chameleons are smaller than your finger"
+    ],
+    "diet": "Carnivore (insects, spiders)",
+    "lifespan": "4-8 years",
+    "size": "1 inch to 2 feet",
+    "conservation_status": "Varies by species"
+  },
+  {
+    "name": "Arctic Fox",
+    "type": "Mammal",
+    "habitat": "Tundra",
+    "description": "Arctic foxes are like nature's little snow ninjas! They have special fur that changes color with the seasons - white in winter and brown in summer. Their thick, fluffy fur keeps them warm in temperatures that would freeze most other animals.",
+    "photo": "https://images.unsplash.com/photo-1605394867860-be103dc2e4e5?w=400&h=300&fit=crop",
+    "facts": [
+      "They can survive temperatures as low as -58°F!",
+      "Their hearing is so good they can hear prey moving under the snow",
+      "They wrap their fluffy tail around their body like a blanket"
+    ],
+    "diet": "Omnivore (small mammals, birds, fish, berries)",
+    "lifespan": "3-6 years",
+    "size": "18-27 inches long",
+    "conservation_status": "Least Concern"
+  },
+  {
+    "name": "Giant Panda",
+    "type": "Mammal",
+    "habitat": "Forest",
+    "description": "Giant pandas are one of the most loved animals in the world! They're famous for their black and white fur and love of bamboo. These playful bears spend up to 14 hours a day eating bamboo and are excellent climbers despite their chubby appearance.",
+    "photo": "https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=400&h=300&fit=crop",
+    "facts": [
+      "They have a special 'thumb' to help grab bamboo",
+      "Baby pandas are pink when they're born and smaller than a mouse!",
+      "They can poop up to 40 times a day because bamboo is hard to digest"
+    ],
+    "diet": "Herbivore (99% bamboo)",
+    "lifespan": "20-30 years",
+    "size": "4-6 feet long",
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "name": "Poison Dart Frog",
+    "type": "Amphibian",
+    "habitat": "Rainforest",
+    "description": "These tiny frogs are some of the most colorful animals in the world! Their bright colors warn other animals that they're poisonous. Some are so small they could sit on your thumbnail, but they're mighty enough to protect themselves from much bigger animals.",
+    "photo": "https://images.unsplash.com/photo-1539979132074-3bdc2717f20b?w=400&h=300&fit=crop",
+    "facts": [
+      "Their bright colors are like a warning sign saying 'Don't eat me!'",
+      "Some are only as big as a paperclip",
+      "Dad frogs carry their babies on their backs"
+    ],
+    "diet": "Carnivore (ants, termites, flies)",
+    "lifespan": "3-15 years",
+    "size": "0.5-2 inches",
+    "conservation_status": "Varies by species"
+  }
+]

@@ -1,0 +1,1205 @@
+{
+  "info": "Images use Wikimedia Commons Special:FilePath service with 500px width. These URLs are optimized for embedding and should load reliably.",
+  "animals": [
+    {
+      "id": 1,
+      "name": "Axolotl",
+      "scientificName": "Ambystoma mexicanum",
+      "facts": [
+        "Axolotls can regenerate entire limbs, organs, and even parts of their brain",
+        "They keep their juvenile features throughout their entire life, a trait called neoteny",
+        "Native only to Lake Xochimilco in Mexico City, they are critically endangered in the wild",
+        "They can come in many colors including pink, white, golden, and black"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AxolotlBE.jpg?width=500"
+    },
+    {
+      "id": 2,
+      "name": "Fossa",
+      "scientificName": "Cryptoprocta ferox",
+      "facts": [
+        "The fossa is Madagascar's largest predator and looks like a cat but is actually related to mongooses",
+        "They have retractable claws like cats and can climb down trees headfirst",
+        "Fossas can leap up to 20 feet between trees while hunting lemurs",
+        "Young fossas are born in tree hollows and stay with their mother for about two years"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fossa_-_Cryptoprocta_ferox.jpg?width=500"
+    },
+    {
+      "id": 3,
+      "name": "Okapi",
+      "scientificName": "Okapia johnstoni",
+      "facts": [
+        "Often called the 'forest giraffe,' okapis are actually the only living relative of giraffes",
+        "They have striped legs like zebras but a body shaped more like a horse",
+        "Their purple-blue tongue can be up to 18 inches long and is used to clean their eyes and ears",
+        "Okapis were unknown to Western science until 1901, despite being known to local people for centuries"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Okapi2.jpg?width=500"
+    },
+    {
+      "id": 4,
+      "name": "Aye-Aye",
+      "scientificName": "Daubentonia madagascariensis",
+      "facts": [
+        "This lemur has a special elongated middle finger used to tap on trees and extract grubs",
+        "Aye-ayes are the world's largest nocturnal primate",
+        "They have continuously growing incisors like rodents, unique among primates",
+        "In Madagascar, some people consider them bad luck, which has threatened their survival"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Daubentonia_madagascariensis_001.jpg?width=500"
+    },
+    {
+      "id": 5,
+      "name": "Pangolin",
+      "scientificName": "Manis sp.",
+      "facts": [
+        "Pangolins are covered in overlapping scales made of keratin, the same material as human fingernails",
+        "When threatened, they roll into a tight ball that is nearly impossible for predators to open",
+        "They are the world's most trafficked mammal due to illegal wildlife trade",
+        "A pangolin's tongue can be longer than its entire body and is stored in its chest cavity"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pangolin_Hardwicke_1835.jpg?width=500"
+    },
+    {
+      "id": 6,
+      "name": "Saiga Antelope",
+      "scientificName": "Saiga tatarica",
+      "facts": [
+        "The saiga has a distinctive bulbous nose that helps filter dust and regulate blood temperature",
+        "These antelopes have been around since the Ice Age and once roamed with woolly mammoths",
+        "They can run at speeds up to 50 miles per hour to escape predators",
+        "Saigas are critically endangered with populations declining by over 95% in recent decades"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg?width=500"
+    },
+    {
+      "id": 7,
+      "name": "Gharial",
+      "scientificName": "Gavialis gangeticus",
+      "facts": [
+        "Gharials have long, thin snouts with over 100 sharp teeth designed for catching fish",
+        "Male gharials develop a bulbous growth on their snout called a 'ghara' used to make buzzing sounds",
+        "They are one of the longest crocodilian species, growing up to 20 feet long",
+        "Gharials are critically endangered with fewer than 1,000 left in the wild"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gharial_crocodile_1.jpg?width=500"
+    },
+    {
+      "id": 8,
+      "name": "Glass Frog",
+      "scientificName": "Centrolenidae family",
+      "facts": [
+        "Glass frogs have translucent skin on their belly, allowing you to see their internal organs",
+        "You can watch their heart beat and food digest through their transparent skin",
+        "Male glass frogs guard their eggs on leaves above streams until they hatch",
+        "When threatened, they can hide their red blood cells in their liver to become nearly invisible"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Espadarana_prosoblepon_-_Cali.jpg?width=500"
+    },
+    {
+      "id": 9,
+      "name": "Mantis Shrimp",
+      "scientificName": "Stomatopoda order",
+      "facts": [
+        "Mantis shrimp have the most complex eyes in the animal kingdom with 16 color receptors (humans have 3)",
+        "They can punch with the acceleration of a bullet, creating a shockwave that stuns prey",
+        "Their punch is so powerful it can break aquarium glass",
+        "They can see circular polarized light, ultraviolet light, and infrared light"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/OdontodactylusScyllarus.jpg?width=500"
+    },
+    {
+      "id": 10,
+      "name": "Star-Nosed Mole",
+      "scientificName": "Condylura cristata",
+      "facts": [
+        "The star-shaped nose has 22 fleshy tentacles with over 25,000 touch receptors",
+        "It can identify and eat food in under 2 seconds, making it the fastest eating mammal",
+        "Star-nosed moles can smell underwater by blowing air bubbles and re-inhaling them",
+        "Despite being nearly blind, they navigate perfectly using their sensitive nose"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Condylura.jpg?width=500"
+    },
+    {
+      "id": 11,
+      "name": "Coconut Crab",
+      "scientificName": "Birgus latro",
+      "facts": [
+        "These are the largest land-living arthropods, with a leg span up to 3 feet",
+        "Coconut crabs can crack open coconuts with their powerful pincers",
+        "They can climb trees and have been known to steal shiny objects from campsites",
+        "Adult coconut crabs cannot swim and will actually drown if kept underwater"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Birgus_latro_in_Piailug.jpg?width=500"
+    },
+    {
+      "id": 12,
+      "name": "Blobfish",
+      "scientificName": "Psychrolutes marcidus",
+      "facts": [
+        "Blobfish live at depths of 2,000-4,000 feet where pressure is 120 times higher than at sea level",
+        "They look normal in deep water but appear 'blobby' when brought to the surface due to pressure change",
+        "Blobfish don't have muscles and simply float above the ocean floor waiting for food to drift by",
+        "They were voted the world's ugliest animal in 2013, but that's just their decompressed appearance"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Psychrolutes_marcidus.jpg?width=500"
+    },
+    {
+      "id": 13,
+      "name": "Leafy Sea Dragon",
+      "scientificName": "Phycodurus eques",
+      "facts": [
+        "Their elaborate leaf-like appendages provide perfect camouflage among kelp and seaweed",
+        "Male sea dragons carry the eggs on their tail for about 8 weeks until they hatch",
+        "They propel themselves using tiny fins that are nearly transparent",
+        "Leafy sea dragons are found only along the southern coast of Australia"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phycodurus_eques1.jpg?width=500"
+    },
+    {
+      "id": 14,
+      "name": "Narwhal",
+      "scientificName": "Monodon monoceros",
+      "facts": [
+        "The narwhal's tusk is actually an elongated tooth that can grow up to 10 feet long",
+        "The tusk has millions of nerve endings and can sense changes in water temperature and pressure",
+        "Male narwhals sometimes 'joust' with their tusks, though the exact reason is still debated",
+        "They are called the 'unicorns of the sea' and live in Arctic waters year-round"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Narwhal_pod.jpg?width=500"
+    },
+    {
+      "id": 15,
+      "name": "Shoebill",
+      "scientificName": "Balaeniceps rex",
+      "facts": [
+        "The shoebill has a massive shoe-shaped bill that can be over 9 inches long",
+        "They can stand completely motionless for hours waiting to ambush prey",
+        "Shoebills make a machine-gun-like clattering sound with their beaks",
+        "They often bow to humans and each other as a form of greeting"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shoebill_at_Ueno_Zoo.jpg?width=500"
+    },
+    {
+      "id": 16,
+      "name": "Kakapo",
+      "scientificName": "Strigops habroptilus",
+      "facts": [
+        "Kakapos are the world's only flightless parrots and the heaviest parrots on Earth",
+        "They have a strong, pleasant odor that has been described as smelling like flowers and honey",
+        "Kakapos can live over 90 years, making them one of the longest-lived birds",
+        "With only about 250 individuals left, each kakapo has a name and is monitored 24/7"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kakapo_-_side_view.jpg?width=500"
+    },
+    {
+      "id": 17,
+      "name": "Proboscis Monkey",
+      "scientificName": "Nasalis larvatus",
+      "facts": [
+        "Male proboscis monkeys have enormous noses that can grow up to 7 inches long",
+        "The large nose amplifies their calls and attracts females - bigger noses are considered more attractive",
+        "They are excellent swimmers with partially webbed feet and can swim underwater for up to 20 meters",
+        "Proboscis monkeys live only on the island of Borneo and are endangered"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Proboscis_monkey_%28Nasalis_larvatus%29_male_head.jpg?width=500"
+    },
+    {
+      "id": 18,
+      "name": "Thorny Dragon",
+      "scientificName": "Moloch horridus",
+      "facts": [
+        "Every inch of their body is covered in sharp spikes for protection against predators",
+        "They can drink water through their skin using tiny channels between their scales",
+        "Thorny dragons have a 'false head' on their neck that they present to predators",
+        "They change color from pale yellow to dark brown depending on temperature"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thorny_dragon.jpg?width=500"
+    },
+    {
+      "id": 19,
+      "name": "Chinese Water Deer",
+      "scientificName": "Hydropotes inermis",
+      "facts": [
+        "Also called vampire deer, males have prominent tusks instead of antlers",
+        "Their fangs can grow up to 3 inches long and are used for fighting other males",
+        "Despite the scary teeth, they are herbivores and only eat plants",
+        "They are excellent swimmers and often live near rivers and marshes"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinese_water_deer_Woburn_2.jpg?width=500"
+    },
+    {
+      "id": 20,
+      "name": "Dumbo Octopus",
+      "scientificName": "Grimpoteuthis sp.",
+      "facts": [
+        "Named for the ear-like fins on their head that look like Dumbo's ears",
+        "They live at extreme depths of 3,000-13,000 feet on the ocean floor",
+        "Dumbo octopuses can flush themselves in different colors in less than a second",
+        "They swallow their prey whole and are the deepest-living octopuses known"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grimpoteuthis_innominata.jpg?width=500"
+    },
+    {
+      "id": 21,
+      "name": "Satanic Leaf-Tailed Gecko",
+      "scientificName": "Uroplatus phantasticus",
+      "facts": [
+        "Their tail looks exactly like a dried, curled leaf for perfect camouflage",
+        "When threatened, they open their mouth wide to display a bright red interior",
+        "They have no eyelids and clean their eyes with their tongue",
+        "Found only in Madagascar, they can hang upside down from branches"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Uroplatus_phantasticus.jpg?width=500"
+    },
+    {
+      "id": 22,
+      "name": "Goblin Shark",
+      "scientificName": "Mitsukurina owstoni",
+      "facts": [
+        "Their jaw can extend forward to catch prey, shooting out like a spring-loaded trap",
+        "Goblin sharks are often called 'living fossils' as they're the only surviving member of their family",
+        "They can sense electrical fields produced by other animals using special organs in their snout",
+        "These deep-sea sharks are rarely seen and much about them remains a mystery"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mistukurina_owstoni_museum_victoria_-_head_detail.jpg?width=500"
+    },
+    {
+      "id": 23,
+      "name": "Platypus",
+      "scientificName": "Ornithorhynchus anatinus",
+      "facts": [
+        "Male platypuses have venomous spurs on their hind legs that can cause severe pain",
+        "They are one of only five species of mammals that lay eggs instead of giving birth",
+        "Platypuses close their eyes and ears underwater and hunt using electroreception",
+        "They have no stomach and food goes directly from their esophagus to their intestines"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wild_Platypus_4.jpg?width=500"
+    },
+    {
+      "id": 24,
+      "name": "Jerboa",
+      "scientificName": "Dipodidae family",
+      "facts": [
+        "These tiny desert rodents have hind legs four times longer than their front legs",
+        "Jerboas can jump up to 10 feet in a single bound despite being only 2-3 inches tall",
+        "They never need to drink water and get all moisture from the seeds they eat",
+        "Their large ears help them hear predators and also help cool their body in the desert heat"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dipodidae_distribution.png?width=500"
+    },
+    {
+      "id": 25,
+      "name": "Maned Wolf",
+      "scientificName": "Chrysocyon brachyurus",
+      "facts": [
+        "Despite the name, maned wolves are not actually wolves but a unique species",
+        "They have incredibly long legs that help them see over tall grass in their habitat",
+        "Their urine smells like cannabis due to a chemical called pyrazine",
+        "Maned wolves are omnivores and fruit makes up about 50% of their diet"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrysocyon_brachyurus_01.jpg?width=500"
+    },
+    {
+      "id": 26,
+      "name": "Slow Loris",
+      "scientificName": "Nycticebus sp.",
+      "facts": [
+        "Slow lorises are the only venomous primate, with toxins produced in glands on their elbows",
+        "They mix the venom with saliva before biting, which can cause severe allergic reactions",
+        "Their huge eyes help them see in the dark as they are nocturnal hunters",
+        "Unfortunately, they are often illegally captured for the pet trade which threatens their survival"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Slow_loris_in_tree.jpg?width=500"
+    },
+    {
+      "id": 27,
+      "name": "Pink Fairy Armadillo",
+      "scientificName": "Chlamyphorus truncatus",
+      "facts": [
+        "At only 4-5 inches long, this is the smallest species of armadillo in the world",
+        "Their pink shell is actually fused to their body and filled with blood vessels for temperature regulation",
+        "They spend most of their life underground and can 'swim' through sand",
+        "Pink fairy armadillos are so rare that scientists know very little about their behavior"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pink_fairy_armadillo.jpg?width=500"
+    },
+    {
+      "id": 28,
+      "name": "Gerenuk",
+      "scientificName": "Litocranius walleri",
+      "facts": [
+        "Gerenuks stand on their hind legs to reach leaves on tall branches, looking like they're standing upright",
+        "Their name means 'giraffe-necked' in Somali due to their unusually long neck",
+        "They never need to drink water and get all their moisture from the plants they eat",
+        "Gerenuks can go their entire lives without ever taking a drink of water"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Litocranius_walleri_%28male%29_-_Phoenix_Zoo.jpg?width=500"
+    },
+    {
+      "id": 29,
+      "name": "Hummingbird Hawk-Moth",
+      "scientificName": "Macroglossum stellatarum",
+      "facts": [
+        "These moths look and behave so much like hummingbirds that people often mistake them",
+        "They can hover in place and fly backwards just like hummingbirds",
+        "Their wings beat 70-80 times per second creating a humming sound",
+        "Unlike most moths, they are active during the day"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Macroglossum_stellatarum_01.jpg?width=500"
+    },
+    {
+      "id": 30,
+      "name": "Tarsier",
+      "scientificName": "Tarsius sp.",
+      "facts": [
+        "Tarsiers have the largest eyes relative to body size of any mammal",
+        "Each eye is the same size as their brain and larger than their stomach",
+        "They can rotate their heads 180 degrees like an owl to look behind them",
+        "Tarsiers are the only entirely carnivorous primate, eating insects and small animals"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tarsius_tarsier.jpg?width=500"
+    },
+    {
+      "id": 31,
+      "name": "Numbat",
+      "scientificName": "Myrmecobius fasciatus",
+      "facts": [
+        "Numbats eat up to 20,000 termites every single day",
+        "They are one of the few marsupials that are active during the day rather than at night",
+        "Numbats have 52 teeth, more than any other land mammal in Australia",
+        "Once widespread, they now survive only in small areas of Western Australia"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Numbat.jpg?width=500"
+    },
+    {
+      "id": 32,
+      "name": "Markhor",
+      "scientificName": "Capra falconeri",
+      "facts": [
+        "Male markhors have spectacular corkscrew-shaped horns that can grow over 5 feet long",
+        "They are excellent climbers and can scale near-vertical cliff faces",
+        "The name 'markhor' means 'snake eater' though they actually eat only plants",
+        "They are the national animal of Pakistan and appear on Pakistani coins"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Markhor-Schraubenziege.jpg?width=500"
+    },
+    {
+      "id": 33,
+      "name": "Sunda Colugo",
+      "scientificName": "Galeopterus variegatus",
+      "facts": [
+        "Also called the flying lemur, though they don't actually fly and aren't lemurs",
+        "They have a large membrane connecting their limbs that allows them to glide up to 200 feet",
+        "Colugos are among the most accomplished gliders in the animal kingdom",
+        "Baby colugos cling to their mother's belly as she glides through the forest"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Galeopterus_variegatus_-_Kaeng_Krachan.jpg?width=500"
+    },
+    {
+      "id": 34,
+      "name": "Babirusa",
+      "scientificName": "Babyrousa sp.",
+      "facts": [
+        "Male babirusas have tusks that grow upward through their snout and curve back toward their forehead",
+        "If not worn down, the tusks can actually grow into the babirusa's own skull",
+        "Their name means 'pig-deer' in Malay due to their unusual appearance",
+        "They are found only on a few Indonesian islands and are considered sacred in some cultures"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Babirusa_male_-_MJ.jpg?width=500"
+    },
+    {
+      "id": 35,
+      "name": "Blue Dragon Sea Slug",
+      "scientificName": "Glaucus atlanticus",
+      "facts": [
+        "This tiny sea slug floats upside down on the ocean surface using a gas-filled sac",
+        "They eat Portuguese man o' war jellyfish and store the stinging cells for their own defense",
+        "Blue dragons are more venomous than the Portuguese man o' war they eat",
+        "They can grow up to 1.2 inches long and are found in tropical oceans worldwide"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Dragon-glaucus_atlanticus_%288568006873%29.jpg?width=500"
+    },
+    {
+      "id": 36,
+      "name": "Naked Mole Rat",
+      "scientificName": "Heterocephalus glaber",
+      "facts": [
+        "Naked mole rats can live for over 30 years, an incredibly long time for a rodent",
+        "They are resistant to cancer and scientists study them to understand why",
+        "They can survive for 18 minutes without oxygen by switching to fructose-based metabolism",
+        "Naked mole rats live in colonies with a queen, like bees or ants, unique among mammals"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nacktmull.jpg?width=500"
+    },
+    {
+      "id": 37,
+      "name": "Red-Lipped Batfish",
+      "scientificName": "Ogcocephalus darwini",
+      "facts": [
+        "This fish appears to be wearing bright red lipstick",
+        "They walk along the ocean floor using their modified fins as legs",
+        "Red-lipped batfish are terrible swimmers and prefer to walk",
+        "They are found only around the Galapagos Islands and off the coast of Peru"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ogcocephalus_darwini_Galapagos.jpg?width=500"
+    },
+    {
+      "id": 38,
+      "name": "Lyrebird",
+      "scientificName": "Menura sp.",
+      "facts": [
+        "Lyrebirds can perfectly mimic almost any sound including chainsaws, car alarms, and camera shutters",
+        "Male lyrebirds have spectacular tail feathers shaped like a lyre, a musical instrument",
+        "They spend up to 90% of their time on the ground despite being capable flyers",
+        "A single lyrebird can have a repertoire of over 20 different bird calls"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%27s_Lyrebird.jpg?width=500"
+    },
+    {
+      "id": 39,
+      "name": "Sun Bear",
+      "scientificName": "Helarctos malayanus",
+      "facts": [
+        "Sun bears are the smallest bear species, weighing only 60-145 pounds",
+        "Their tongue can extend up to 10 inches to extract honey and insects from crevices",
+        "Each sun bear has a unique chest marking, like a fingerprint",
+        "They are excellent climbers and spend much of their time in trees"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sitting_sun_bear.jpg?width=500"
+    },
+    {
+      "id": 40,
+      "name": "Hoatzin",
+      "scientificName": "Opisthocomus hoazin",
+      "facts": [
+        "Baby hoatzins have claws on their wings that help them climb trees",
+        "They are sometimes called 'stink birds' because they smell like manure",
+        "Hoatzins are the only birds that digest food like cows, fermenting leaves in their crop",
+        "They are so heavy from their digestive system that they can barely fly"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoatzin_%28Opisthocomus_hoazin%29_3.jpg?width=500"
+    },
+    {
+      "id": 41,
+      "name": "Ocean Sunfish",
+      "scientificName": "Mola mola",
+      "facts": [
+        "Ocean sunfish are the heaviest bony fish in the world, weighing up to 5,000 pounds",
+        "A female sunfish can produce up to 300 million eggs at once, more than any other vertebrate",
+        "They often swim on their side at the ocean surface to warm up in the sun",
+        "Despite their size, they mainly eat jellyfish and are surprisingly gentle"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunfish2.jpg?width=500"
+    },
+    {
+      "id": 42,
+      "name": "Fennec Fox",
+      "scientificName": "Vulpes zerda",
+      "facts": [
+        "Fennec foxes have the largest ears relative to body size of any canid",
+        "Their enormous ears dissipate heat and help them stay cool in the Sahara Desert",
+        "They can hear prey moving underground from several feet away",
+        "Fennec foxes can go weeks without water, getting moisture from their food"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fennec_Fox.jpg?width=500"
+    },
+    {
+      "id": 43,
+      "name": "Honey Badger",
+      "scientificName": "Mellivora capensis",
+      "facts": [
+        "Honey badgers have incredibly thick skin that's too tough for most predators to bite through",
+        "They are immune to many types of venom including cobra and scorpion stings",
+        "Honey badgers will attack animals much larger than themselves and are fearless",
+        "They can run backwards as fast as they can run forwards"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Honey_badger.jpg?width=500"
+    },
+    {
+      "id": 44,
+      "name": "Pufferfish",
+      "scientificName": "Tetraodontidae family",
+      "facts": [
+        "Pufferfish contain tetrodotoxin, which is 1,200 times more deadly than cyanide",
+        "When threatened, they can inflate to several times their normal size by gulping water",
+        "There is no antidote to pufferfish poison, yet they are considered a delicacy in Japan",
+        "They can inflate and deflate up to three times before needing to rest"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arothron_hispidus.jpg?width=500"
+    },
+    {
+      "id": 45,
+      "name": "Cassowary",
+      "scientificName": "Casuarius sp.",
+      "facts": [
+        "Cassowaries are considered the most dangerous bird in the world",
+        "They have a 5-inch claw on each foot that can be used as a deadly weapon",
+        "The casque (helmet) on their head may help them navigate through dense forest",
+        "They can run at speeds up to 30 mph and jump up to 5 feet high"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Casuarius_casuarius_Southern_Cassowary_Papua_New_Guinea_by_Nick_Hobgood.jpg?width=500"
+    },
+    {
+      "id": 46,
+      "name": "Frilled Lizard",
+      "scientificName": "Chlamydosaurus kingii",
+      "facts": [
+        "When threatened, they unfold a large frill around their neck to look bigger and more threatening",
+        "Frilled lizards can run on their hind legs at high speeds",
+        "Their frill can extend up to 12 inches in diameter",
+        "They spend most of their time in trees and only come down to feed or flee"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frilled-lizard.jpg?width=500"
+    },
+    {
+      "id": 47,
+      "name": "Pistol Shrimp",
+      "scientificName": "Alpheidae family",
+      "facts": [
+        "They snap their claw so fast it creates a bubble that reaches 8,000 degrees Fahrenheit",
+        "The snap is louder than a gunshot and can stun or kill prey",
+        "The collapsing bubble briefly produces light in a process called sonoluminescence",
+        "Pistol shrimp are one of the loudest animals in the ocean"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alpheus_dentipes.jpg?width=500"
+    },
+    {
+      "id": 48,
+      "name": "Wombat",
+      "scientificName": "Vombatidae family",
+      "facts": [
+        "Wombats are the only animals that produce cube-shaped poop",
+        "They use their cubic droppings to mark territory on rocks and logs where they won't roll away",
+        "Wombats have backwards-facing pouches so dirt doesn't get in while digging",
+        "Their teeth never stop growing throughout their entire life"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vombatus_ursinus_-Maria_Island_National_Park.jpg?width=500"
+    },
+    {
+      "id": 49,
+      "name": "Hammerhead Worm",
+      "scientificName": "Bipalium sp.",
+      "facts": [
+        "These flatworms have a distinctive hammer-shaped head",
+        "They produce tetrodotoxin, the same poison found in pufferfish",
+        "Hammerhead worms can regenerate into two complete worms if cut in half",
+        "They hunt earthworms by tracking their slime trails"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bipalium_kewense.JPG?width=500"
+    },
+    {
+      "id": 50,
+      "name": "Malayan Tapir",
+      "scientificName": "Tapirus indicus",
+      "facts": [
+        "Tapirs look like a mix between a pig and an elephant with a flexible trunk-like snout",
+        "Their black and white coloring may look bold, but it actually helps them hide in shadows",
+        "Baby tapirs have spots and stripes that fade as they grow older",
+        "Tapirs are excellent swimmers and often dive to the bottom of rivers to walk along the bed"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Malayan_Tapir_2.jpg?width=500"
+    },
+    {
+      "id": 51,
+      "name": "Binturong",
+      "scientificName": "Arctictis binturong",
+      "facts": [
+        "Binturongs smell like buttered popcorn due to a chemical in their scent glands",
+        "They are one of only two carnivores with a prehensile tail (the other is the kinkajou)",
+        "Despite being called 'bearcats,' they are not related to bears or cats",
+        "They play an important role in seed dispersal for strangler fig trees"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Binturong_in_Overloon.jpg?width=500"
+    },
+    {
+      "id": 52,
+      "name": "Secretary Bird",
+      "scientificName": "Sagittarius serpentarius",
+      "facts": [
+        "Secretary birds can deliver kicks with 5 times their own body weight in force",
+        "They hunt snakes by stomping on them with their powerful legs",
+        "Their kicks are so fast they happen in less than 15 milliseconds",
+        "They can stand over 4 feet tall and have elaborate head feathers"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Secretary_bird_%28Sagittarius_serpentarius%29.jpg?width=500"
+    },
+    {
+      "id": 53,
+      "name": "Japanese Spider Crab",
+      "scientificName": "Macrocheira kaempferi",
+      "facts": [
+        "With a leg span of up to 12 feet, these are the largest arthropods on Earth",
+        "They can weigh up to 42 pounds and live for over 100 years",
+        "Japanese spider crabs decorate their shells with sponges and other organisms for camouflage",
+        "They live at depths of 150-2,000 feet in the waters around Japan"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_spider_crab.jpg?width=500"
+    },
+    {
+      "id": 54,
+      "name": "Komondor Dog",
+      "scientificName": "Canis lupus familiaris",
+      "facts": [
+        "Komondors have a distinctive corded coat that looks like mop strings or dreadlocks",
+        "Their coat can take up to two years to fully develop into cords",
+        "Originally bred in Hungary to guard livestock, they blend in perfectly with sheep",
+        "Their coat is naturally waterproof and protects them from harsh weather"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Komondor_delvin.jpg?width=500"
+    },
+    {
+      "id": 55,
+      "name": "Moray Eel",
+      "scientificName": "Muraenidae family",
+      "facts": [
+        "Moray eels have a second set of jaws in their throat called pharyngeal jaws",
+        "These second jaws shoot forward to drag prey down into their stomach",
+        "They secrete a toxic mucus that protects them from bacteria",
+        "Moray eels often hunt cooperatively with grouper fish in a rare fish partnership"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gymnothorax_javanicus.jpg?width=500"
+    },
+    {
+      "id": 56,
+      "name": "Takin",
+      "scientificName": "Budorcas taxicolor",
+      "facts": [
+        "Takins look like a bizarre mix of a goat and a moose",
+        "They secrete an oily substance that protects them from cold mountain weather",
+        "Takins are the national animal of Bhutan",
+        "They can climb steep mountain slopes and are surprisingly agile despite their bulk"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Takin_Mishmi_Budorcas_taxicolor_2.jpg?width=500"
+    },
+    {
+      "id": 57,
+      "name": "Lamprey",
+      "scientificName": "Petromyzontiformes order",
+      "facts": [
+        "Lampreys are jawless fish with a circular mouth full of teeth",
+        "They attach to other fish and suck their blood like underwater vampires",
+        "Lampreys have existed for over 360 million years with little change",
+        "They have a single nostril in the middle of their head"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Boca_de_lamprea.1_-_Aquarium_Finisterrae.JPG?width=500"
+    },
+    {
+      "id": 58,
+      "name": "Inca Tern",
+      "scientificName": "Larosterna inca",
+      "facts": [
+        "Inca terns have spectacular white 'mustaches' that curl backward from their face",
+        "Their mustaches are actually special feathers that grow longer as they age",
+        "They live along the coasts of Peru and Chile and feed on small fish",
+        "Inca terns can dive underwater to catch their prey"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Inca_Tern_RWD2.jpg?width=500"
+    },
+    {
+      "id": 59,
+      "name": "Capybara",
+      "scientificName": "Hydrochoerus hydrochaeris",
+      "facts": [
+        "Capybaras are the world's largest rodents, weighing up to 140 pounds",
+        "They are highly social and live in groups of 10-20 individuals",
+        "Capybaras can hold their breath underwater for up to 5 minutes",
+        "They are so friendly that many other animals like to sit on them"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Capybara_%28Hydrochoerus_hydrochaeris%29.JPG?width=500"
+    },
+    {
+      "id": 60,
+      "name": "Beluga Sturgeon",
+      "scientificName": "Huso huso",
+      "facts": [
+        "Beluga sturgeons can live for over 100 years and grow up to 24 feet long",
+        "They produce the most expensive caviar in the world",
+        "These ancient fish have existed for over 200 million years",
+        "Belugas can weigh over 3,000 pounds, making them one of the largest freshwater fish"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Huso_huso_side_view.jpg?width=500"
+    },
+    {
+      "id": 61,
+      "name": "Peacock Mantis Shrimp",
+      "scientificName": "Odontodactylus scyllarus",
+      "facts": [
+        "They have the fastest punch in the animal kingdom at 50 mph",
+        "Their punch accelerates faster than a 22-caliber bullet",
+        "They can see 12 primary colors compared to humans who see 3",
+        "In aquariums, they have been known to break through glass with their punch"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/OdontodactylusScyllarus.jpg?width=500"
+    },
+    {
+      "id": 62,
+      "name": "Bactrian Camel",
+      "scientificName": "Camelus bactrianus",
+      "facts": [
+        "Bactrian camels have two humps (unlike dromedary camels which have one)",
+        "Their humps store fat, not water, which can be converted to energy when food is scarce",
+        "They can drink up to 30 gallons of water in just 13 minutes",
+        "Wild Bactrian camels are critically endangered with fewer than 1,000 remaining"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bactrian.camel.sideon.arp.jpg?width=500"
+    },
+    {
+      "id": 63,
+      "name": "Mandrill",
+      "scientificName": "Mandrillus sphinx",
+      "facts": [
+        "Male mandrills have the most colorful faces of any mammal",
+        "Their bright coloration becomes more vivid when they are excited or aggressive",
+        "Mandrills are the world's largest monkeys, with males weighing up to 120 pounds",
+        "They live in groups called hordes that can contain up to 800 individuals"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandrill_at_san_francisco_zoo.jpg?width=500"
+    },
+    {
+      "id": 64,
+      "name": "Peacock Spider",
+      "scientificName": "Maratus sp.",
+      "facts": [
+        "Male peacock spiders perform elaborate dances to attract females",
+        "They raise and wave their colorful abdominal flaps like a peacock's tail",
+        "These tiny spiders are only about 5 millimeters long",
+        "If the female is not impressed by the dance, she may try to eat the male"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maratus_volans.jpg?width=500"
+    },
+    {
+      "id": 65,
+      "name": "Hooded Seal",
+      "scientificName": "Cystophora cristata",
+      "facts": [
+        "Males can inflate a large red balloon from one nostril to attract females",
+        "They also have an inflatable sac on their head that looks like a hood",
+        "Hooded seal pups have the shortest nursing period of any mammal at just 4 days",
+        "They can dive to depths of over 3,000 feet and hold their breath for an hour"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hooded_seal.jpg?width=500"
+    },
+    {
+      "id": 66,
+      "name": "Basking Shark",
+      "scientificName": "Cetorhinus maximus",
+      "facts": [
+        "Basking sharks are the second-largest fish in the world after whale sharks",
+        "Despite their huge size (up to 40 feet), they only eat tiny plankton",
+        "They filter up to 2,000 tons of water per hour through their gills",
+        "Basking sharks sometimes breach out of the water though scientists aren't sure why"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cetorhinus_maximus_by_greg_skomal.jpg?width=500"
+    },
+    {
+      "id": 67,
+      "name": "Mata Mata Turtle",
+      "scientificName": "Chelus fimbriata",
+      "facts": [
+        "Their bumpy shell and head look exactly like pieces of bark and dead leaves",
+        "Mata matas are ambush predators that sit motionless and wait for prey",
+        "They create a vacuum by opening their huge mouth to suck in prey and water",
+        "Their neck is so wide they cannot retract their head into their shell"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Matamata.jpg?width=500"
+    },
+    {
+      "id": 68,
+      "name": "Strawberry Poison Dart Frog",
+      "scientificName": "Oophaga pumilio",
+      "facts": [
+        "These tiny frogs come in over 30 different color variations from red to blue",
+        "Their bright colors warn predators that they are poisonous",
+        "Mother frogs carry tadpoles on their backs to place them in water-filled plants",
+        "They feed their tadpoles unfertilized eggs as their main food source"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Strawberry_poison-dart_frog_%28Oophaga_pumilio%29.JPG?width=500"
+    },
+    {
+      "id": 69,
+      "name": "Shoebill Stork",
+      "scientificName": "Balaeniceps rex",
+      "facts": [
+        "Shoebills can stand motionless for hours, looking like statues",
+        "They ambush prey by suddenly lunging forward and clamping down with their massive bill",
+        "Shoebills often decapitate their prey before swallowing it",
+        "They make a sound like a machine gun by rapidly clapping their bill"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shoebill_at_Ueno_Zoo.jpg?width=500"
+    },
+    {
+      "id": 70,
+      "name": "Hagfish",
+      "scientificName": "Myxini class",
+      "facts": [
+        "Hagfish produce enormous amounts of slime when threatened, clogging predators' gills",
+        "They can tie themselves into a knot to escape the slime or scrape it off",
+        "Hagfish have a skull but no backbone, making them neither fish nor vertebrate",
+        "They can go months without eating and absorb nutrients through their skin"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Myxine_glutinosa.jpg?width=500"
+    },
+    {
+      "id": 71,
+      "name": "Kinkajou",
+      "scientificName": "Potos flavus",
+      "facts": [
+        "Kinkajous have a prehensile tail that acts like a fifth hand",
+        "Their tongue can extend up to 5 inches to reach nectar and honey",
+        "They are sometimes called 'honey bears' though they are actually related to raccoons",
+        "Kinkajous are one of the few carnivores that are almost entirely frugivorous"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Potos_flavus_4.jpg?width=500"
+    },
+    {
+      "id": 72,
+      "name": "Flying Dragon",
+      "scientificName": "Draco volans",
+      "facts": [
+        "Also called flying dragons, they can glide up to 30 feet between trees",
+        "They extend rib-supported wing flaps to glide through the air",
+        "Males have a bright yellow dewlap while females have blue-gray ones",
+        "They spend almost their entire lives in trees and rarely touch the ground"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Draco_volans_-_Khao_Yai_National_Park.jpg?width=500"
+    },
+    {
+      "id": 73,
+      "name": "Quokka",
+      "scientificName": "Setonix brachyurus",
+      "facts": [
+        "Quokkas are often called the world's happiest animal due to their smile-like expression",
+        "They are native only to a small corner of southwestern Australia",
+        "Quokkas can climb trees to reach fresh leaves",
+        "They are not afraid of humans and often approach people, which has led to selfie-taking tourism"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rottnest_Quokka_2004_SeanMcClean.jpg?width=500"
+    },
+    {
+      "id": 74,
+      "name": "Anglerfish",
+      "scientificName": "Lophiiformes order",
+      "facts": [
+        "Female anglerfish have a glowing lure on their head to attract prey in the deep sea",
+        "Male anglerfish are tiny and attach to females, eventually fusing and sharing blood",
+        "Some species live at depths where the pressure is 120 times greater than at the surface",
+        "Their teeth are angled inward so prey cannot escape once caught"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Himantolophus.jpg?width=500"
+    },
+    {
+      "id": 75,
+      "name": "Caracal",
+      "scientificName": "Caracal caracal",
+      "facts": [
+        "Caracals have distinctive black ear tufts that can be 2 inches long",
+        "They can leap 10 feet high to catch birds right out of the air",
+        "Caracals can take down prey much larger than themselves",
+        "Ancient Egyptians trained caracals to catch birds for them"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caracl_%2801%29%2C_Paris%2C_d%C3%A9cembre_2013.jpg?width=500"
+    },
+    {
+      "id": 76,
+      "name": "Harpy Eagle",
+      "scientificName": "Harpia harpyja",
+      "facts": [
+        "Harpy eagles have talons larger than a grizzly bear's claws",
+        "They can lift prey weighing up to half their own body weight",
+        "Harpy eagles build huge nests that can be used for multiple generations",
+        "They are named after the harpies of Greek mythology - creatures that were half-bird, half-woman"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Harpia_harpyja_-falconry_show_-flying-8a.jpg?width=500"
+    },
+    {
+      "id": 77,
+      "name": "Armadillo Girdled Lizard",
+      "scientificName": "Ouroborus cataphractus",
+      "facts": [
+        "When threatened, they curl into a ball and bite their tail, forming a protective ring",
+        "Their scales form armor-like protection similar to an armadillo",
+        "They give birth to live young rather than laying eggs, rare for lizards",
+        "Only 1-2 babies are born at a time after a 6-8 month pregnancy"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cordylus_cataphractus.jpg?width=500"
+    },
+    {
+      "id": 78,
+      "name": "Fishing Cat",
+      "scientificName": "Prionailurus viverrinus",
+      "facts": [
+        "Unlike most cats, fishing cats love water and are excellent swimmers",
+        "They have partially webbed paws that help them swim and catch fish",
+        "Fishing cats can dive underwater to catch fish with their mouths",
+        "They tap the water surface with their paw to mimic insect movements and lure fish"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fishing_cat_in_San_Diego.jpg?width=500"
+    },
+    {
+      "id": 79,
+      "name": "Solenodon",
+      "scientificName": "Solenodon sp.",
+      "facts": [
+        "Solenodons are one of the few venomous mammals, with toxic saliva",
+        "They have existed virtually unchanged for 76 million years",
+        "Their long snout is flexible and can move in all directions",
+        "They walk with an unusual zigzag gait using an alternating side-to-side motion"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Solenodon_marcanoi_fossil.jpg?width=500"
+    },
+    {
+      "id": 80,
+      "name": "Bongo Antelope",
+      "scientificName": "Tragelaphus eurycerus",
+      "facts": [
+        "Bongos are the largest and heaviest forest antelope species",
+        "Both males and females have spectacular spiral horns",
+        "They are the only tragelaphid where females have horns",
+        "Bongos have a unique color pattern with 10-15 white stripes on their reddish coat"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bongo_%28Tragelaphus_eurycerus%29_male.jpg?width=500"
+    },
+    {
+      "id": 81,
+      "name": "Praying Mantis",
+      "scientificName": "Mantodea order",
+      "facts": [
+        "Praying mantises are the only insects that can turn their heads 180 degrees",
+        "They have five eyes - two large compound eyes and three simple eyes",
+        "Female mantises sometimes eat males during or after mating",
+        "They can catch prey in just 50-70 milliseconds"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mantis_Hymenopus_coronatus_5_Luc_Viatour.jpg?width=500"
+    },
+    {
+      "id": 82,
+      "name": "Blue Poison Dart Frog",
+      "scientificName": "Dendrobates tinctorius azureus",
+      "facts": [
+        "Their bright blue color warns predators that they are poisonous",
+        "Indigenous people used their poison to coat blow darts for hunting",
+        "They get their toxins from the insects they eat and lose toxicity in captivity",
+        "Males wrestle to establish territory and attract females"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dendrobates_azureus_%28Dendrobates_tinctorius%29_Edit.jpg?width=500"
+    },
+    {
+      "id": 83,
+      "name": "Pygmy Seahorse",
+      "scientificName": "Hippocampus bargibanti",
+      "facts": [
+        "Pygmy seahorses are perfectly camouflaged to match the coral they live on",
+        "They are so small (less than 1 inch) they weren't discovered until 1969",
+        "Males carry and give birth to the babies in a special pouch",
+        "Their eyes can move independently to watch for predators and prey"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hippocampus_bargibanti_%28Pygmy_seahorse%29.jpg?width=500"
+    },
+    {
+      "id": 84,
+      "name": "Tasmanian Devil",
+      "scientificName": "Sarcophilus harrisii",
+      "facts": [
+        "They have one of the strongest bites relative to body size of any mammal",
+        "Tasmanian devils can eat up to 40% of their body weight in 30 minutes",
+        "They make spine-chilling screeching sounds that inspired their name",
+        "Their ears turn red when they are angry or excited"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tasmanian_Devil_Facial_Tumour_Disease.jpg?width=500"
+    },
+    {
+      "id": 85,
+      "name": "Elephant Shrew",
+      "scientificName": "Macroscelididae family",
+      "facts": [
+        "Despite their name, elephant shrews are more closely related to elephants than shrews",
+        "They have a long flexible nose-trunk used to find insects",
+        "Elephant shrews can run at speeds up to 18 mph",
+        "They mate for life and pairs stay together year-round"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elephantulus_rufescens.jpg?width=500"
+    },
+    {
+      "id": 86,
+      "name": "Bombardier Beetle",
+      "scientificName": "Brachinus sp.",
+      "facts": [
+        "They spray boiling hot toxic chemicals from their abdomen when threatened",
+        "The spray reaches 212\u00b0F (100\u00b0C) and is ejected with an audible pop",
+        "They mix two chemicals in a special chamber that causes an explosive reaction",
+        "The spray can be aimed in any direction with precision"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bombardier_beetle.jpg?width=500"
+    },
+    {
+      "id": 87,
+      "name": "Irrawaddy Dolphin",
+      "scientificName": "Orcaella brevirostris",
+      "facts": [
+        "They have a rounded head with no beak, giving them a unique appearance",
+        "Irrawaddy dolphins can spit water to herd fish toward fishermen's nets",
+        "In Myanmar and Cambodia, they cooperatively fish with humans",
+        "They can move their head up and down and side to side unlike most dolphins"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Irrawaddy_dolphin.jpg?width=500"
+    },
+    {
+      "id": 88,
+      "name": "Glass Squid",
+      "scientificName": "Cranchiidae family",
+      "facts": [
+        "Their transparent bodies make them nearly invisible in the ocean",
+        "Only their eyes are visible - everything else is see-through",
+        "Some species have eyes that look up to spot prey silhouettes",
+        "Young glass squid are completely transparent while adults develop some pigmentation"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cranchiidae.jpg?width=500"
+    },
+    {
+      "id": 89,
+      "name": "Bearded Vulture",
+      "scientificName": "Gypaetus barbatus",
+      "facts": [
+        "Also called lammergeiers, they drop bones from great heights to break them open",
+        "They eat bone marrow which makes up 85-90% of their diet",
+        "Their stomach acid is so strong it can digest bones in about 24 hours",
+        "They sometimes stain their feathers red by bathing in iron-rich dirt"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gypaetus_barbatus_-Gauteng%2C_South_Africa-8.jpg?width=500"
+    },
+    {
+      "id": 90,
+      "name": "Rusty-Spotted Cat",
+      "scientificName": "Prionailurus rubiginosus",
+      "facts": [
+        "These are the world's smallest wild cats, weighing only 2-3.5 pounds",
+        "Despite their tiny size, they are fierce hunters",
+        "Rusty-spotted cats are excellent climbers and often hunt in trees",
+        "They are native to India and Sri Lanka and are rarely seen in the wild"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rusty-spotted_cat.jpg?width=500"
+    },
+    {
+      "id": 91,
+      "name": "Sea Pig",
+      "scientificName": "Scotoplanes globosa",
+      "facts": [
+        "Sea pigs are actually sea cucumbers that live on the deep ocean floor",
+        "They walk on leg-like appendages across the seafloor",
+        "Sea pigs extract organic particles from deep-sea mud for food",
+        "They often travel in large herds across the ocean floor"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scotoplanes_globosa.jpg?width=500"
+    },
+    {
+      "id": 92,
+      "name": "Dik-Dik",
+      "scientificName": "Madoqua sp.",
+      "facts": [
+        "Dik-diks are tiny antelopes that stand only 12-16 inches tall",
+        "They got their name from the alarm calls females make",
+        "Dik-diks mate for life and pairs are rarely more than 15 feet apart",
+        "They have preorbital glands that produce a dark sticky secretion to mark territory"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kirk%27s_Dik-dik_%28Madoqua_kirkii%29_male.jpg?width=500"
+    },
+    {
+      "id": 93,
+      "name": "Ribbon Eel",
+      "scientificName": "Rhinomuraena quaesita",
+      "facts": [
+        "Ribbon eels can be bright blue, yellow, or black depending on life stage",
+        "They start life as males and later transform into females",
+        "Their nostrils look like ornate leaf-like structures on their snout",
+        "Ribbon eels rarely leave their burrows, catching prey by ambush"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhinomuraena_quaesita_2.jpg?width=500"
+    },
+    {
+      "id": 94,
+      "name": "Aardvark",
+      "scientificName": "Orycteropus afer",
+      "facts": [
+        "Aardvarks can eat up to 50,000 ants and termites in one night",
+        "Their name means 'earth pig' in Afrikaans",
+        "They have thick skin that protects them from insect bites",
+        "Aardvarks are excellent diggers and can excavate 2 feet in 15 seconds"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Orycteropus_afer_-_Otijiwarongo%2C_Namibia-8.jpg?width=500"
+    },
+    {
+      "id": 95,
+      "name": "Dugong",
+      "scientificName": "Dugong dugon",
+      "facts": [
+        "Dugongs are closely related to manatees and are sometimes called 'sea cows'",
+        "They were likely the inspiration for ancient mermaid legends",
+        "Dugongs can hold their breath for up to 6 minutes",
+        "They are the only strictly marine herbivorous mammals"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dugong_in_TGI.jpg?width=500"
+    },
+    {
+      "id": 96,
+      "name": "Hairy Frogfish",
+      "scientificName": "Antennarius striatus",
+      "facts": [
+        "They are covered in hair-like structures that help them blend in with coral",
+        "Frogfish walk along the ocean floor using modified fins like legs",
+        "They have a lure on their head that they wiggle to attract prey",
+        "Their mouth can expand to 12 times its normal size to swallow large prey"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antennarius_striatus%2C_Lembeh2.jpg?width=500"
+    },
+    {
+      "id": 97,
+      "name": "Iberian Lynx",
+      "scientificName": "Lynx pardinus",
+      "facts": [
+        "Once the world's most endangered cat species, conservation efforts have helped recovery",
+        "They have distinctive facial ruffs that look like a beard",
+        "Iberian lynx depend heavily on rabbits which make up 80-90% of their diet",
+        "They are smaller than other lynx species but have longer legs"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lynx_pardinus_7.jpg?width=500"
+    },
+    {
+      "id": 98,
+      "name": "Lowland Streaked Tenrec",
+      "scientificName": "Hemicentetes semispinosus",
+      "facts": [
+        "Tenrecs communicate by rubbing specialized quills together to create sound",
+        "They are one of the few mammals that use stridulation (rubbing body parts together)",
+        "Bright yellow stripes warn predators of their sharp defensive quills",
+        "Found only in Madagascar, they are not closely related to any other animal group"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hemicentetes_semispinosus_001.jpg?width=500"
+    },
+    {
+      "id": 99,
+      "name": "Vampire Squid",
+      "scientificName": "Vampyroteuthis infernalis",
+      "facts": [
+        "Despite the name, vampire squid don't suck blood - they eat marine snow",
+        "They can turn themselves inside-out to reveal spines as a defense",
+        "Their scientific name means 'vampire squid from hell'",
+        "They have the largest eyes relative to body size of any animal"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vampyroteuthis_infernalis.jpg?width=500"
+    },
+    {
+      "id": 100,
+      "name": "Margay",
+      "scientificName": "Leopardus wiedii",
+      "facts": [
+        "Margays can rotate their hind legs 180 degrees allowing them to climb down trees head-first",
+        "They are one of only two cat species that can do this (the other is the clouded leopard)",
+        "Margays can mimic the calls of baby monkeys to lure prey",
+        "They spend most of their lives in trees and rarely come to the ground"
+      ],
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Margay_%28Leopardus_wiedii%29.jpg?width=500"
+    }
+  ]
+}

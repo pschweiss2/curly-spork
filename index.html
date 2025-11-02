@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Explorer - Discover Obscure Animals!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🐾 Animal Explorer</h1>
+        <p>Discover amazing obscure animals from around the world!</p>
+    </header>
+
+    <main>
+        <section class="controls">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search for animals...">
+            </div>
+            <div class="filter-container">
+                <select id="habitatFilter">
+                    <option value="">All Habitats</option>
+                </select>
+                <select id="typeFilter">
+                    <option value="">All Types</option>
+                </select>
+                <button id="randomAnimalBtn" class="random-btn">
+                    🎲 Random Animal
+                </button>
+            </div>
+        </section>
+
+        <section id="animalGrid" class="animal-grid">
+            <!-- Animal cards will be dynamically generated here -->
+        </section>
+
+        <div id="loadingSpinner" class="loading-spinner">
+            <div class="spinner"></div>
+            <p>Loading amazing animals...</p>
+        </div>
+    </main>
+
+    <!-- Animal Detail Modal -->
+    <div id="animalModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="animalDetails"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

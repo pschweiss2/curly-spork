@@ -1,0 +1,486 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: linear-gradient(135deg, #a8e6cf 0%, #dcedc8 100%);
+    min-height: 100vh;
+    color: #2e5266;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #2e7d32;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #4e6166;
+}
+
+/* Controls section */
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding: 2rem 1rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.search-container {
+    flex: 1;
+    min-width: 250px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 1rem;
+    border: 3px solid #81c784;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+#searchInput:focus {
+    border-color: #4caf50;
+    box-shadow: 0 0 15px rgba(76, 175, 80, 0.3);
+}
+
+.filter-container {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+select {
+    padding: 1rem;
+    border: 3px solid #81c784;
+    border-radius: 20px;
+    background: white;
+    font-size: 1rem;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+select:focus {
+    border-color: #4caf50;
+    box-shadow: 0 0 10px rgba(76, 175, 80, 0.3);
+}
+
+/* Random button styles */
+.random-btn {
+    padding: 1rem 1.5rem;
+    border: 3px solid #81c784;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #81c784 0%, #4caf50 100%);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(129, 199, 132, 0.3);
+}
+
+.random-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(129, 199, 132, 0.4);
+    background: linear-gradient(135deg, #4caf50 0%, #81c784 100%);
+}
+
+.random-btn:active {
+    transform: translateY(-1px);
+    animation: bounce 0.6s ease;
+}
+
+/* Shake animation for random button (exciting effect) */
+.random-btn.shake {
+    animation: shake 0.85s cubic-bezier(.36,.07,.19,.97);
+    transform-origin: center;
+    box-shadow: 0 12px 32px rgba(76, 175, 80, 0.35);
+}
+
+@keyframes shake {
+    0% { transform: translateX(0) rotate(0deg) scale(1); }
+    10% { transform: translateX(-8px) rotate(-6deg) scale(1.02); }
+    20% { transform: translateX(8px) rotate(6deg) scale(1.02); }
+    30% { transform: translateX(-6px) rotate(-4deg) scale(1.01); }
+    40% { transform: translateX(6px) rotate(4deg) scale(1.01); }
+    50% { transform: translateX(-4px) rotate(-2deg) scale(1.005); }
+    60% { transform: translateX(4px) rotate(2deg) scale(1.005); }
+    70% { transform: translateX(-2px) rotate(-1deg); }
+    80% { transform: translateX(2px) rotate(1deg); }
+    90% { transform: translateX(-1px) rotate(0deg); }
+    100% { transform: translateX(0) rotate(0deg) scale(1); }
+}
+
+/* Shuffle animation for top-three cards */
+.animal-card.shuffling {
+    animation: card-shuffle 0.85s cubic-bezier(.36,.07,.19,.97) both;
+}
+
+@keyframes card-shuffle {
+    0% { transform: translateY(0) scale(1); z-index: 1; }
+    20% { transform: translateY(-12px) rotate(-4deg) scale(1.02); z-index: 2; }
+    40% { transform: translateX(18px) rotate(6deg) scale(1.04); z-index: 3; }
+    60% { transform: translateX(-18px) rotate(-6deg) scale(1.02); z-index: 2; }
+    80% { transform: translateY(-6px) rotate(2deg) scale(1.01); z-index: 1; }
+    100% { transform: translateY(0) scale(1); z-index: 1; }
+}
+
+/* Animal grid */
+.animal-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Animal cards */
+.animal-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border: 3px solid transparent;
+}
+
+.animal-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    border-color: #4caf50;
+}
+
+.animal-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background: linear-gradient(45deg, #f0f0f0, #e0e0e0);
+}
+
+/* Image placeholder styles */
+.image-placeholder {
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 3px solid #81c784;
+}
+
+.image-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    opacity: 0.7;
+}
+
+.image-link {
+    color: #2e7d32;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    background: white;
+    border-radius: 20px;
+    border: 2px solid #4caf50;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.image-link:hover {
+    background: #4caf50;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+/* Pronounce button styling */
+.pronounce-btn {
+    margin-left: 0.6rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 14px;
+    border: 2px solid #4caf50;
+    background: white;
+    color: #2e7d32;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.pronounce-btn:hover {
+    background: #4caf50;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.pronounce-btn.speaking {
+    background: #4caf50;
+    color: white;
+    box-shadow: 0 6px 14px rgba(76,175,80,0.25);
+}
+
+.animal-info {
+    padding: 1.5rem;
+}
+
+.animal-name {
+    font-size: 1.5rem;
+    color: #2e7d32;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.animal-type {
+    background: #81c784;
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    display: inline-block;
+    margin-bottom: 0.8rem;
+}
+
+.animal-habitat {
+    color: #5d4e75;
+    font-weight: bold;
+    margin-bottom: 0.8rem;
+}
+
+.animal-description {
+    color: #555;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Loading spinner */
+.loading-spinner {
+    text-align: center;
+    padding: 3rem;
+    display: none;
+}
+
+.loading-spinner.active {
+    display: block;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #e0e0e0;
+    border-top: 5px solid #4caf50;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 1rem;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Modal styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background-color: white;
+    margin: 5% auto;
+    padding: 2rem;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 2rem;
+    font-weight: bold;
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #333;
+}
+
+.modal .animal-image {
+    width: 100%;
+    height: 250px;
+    border-radius: 15px;
+    margin-bottom: 1.5rem;
+}
+
+.modal .image-placeholder.modal-image {
+    height: 250px;
+    border-radius: 15px;
+    margin-bottom: 1.5rem;
+    border-bottom: none;
+}
+
+.modal .image-placeholder.modal-image .image-icon {
+    font-size: 4rem;
+}
+
+.modal .image-placeholder.modal-image .image-link {
+    font-size: 1.1rem;
+    padding: 0.75rem 1.5rem;
+}
+
+/* Random indicator in modal */
+.random-indicator {
+    background: linear-gradient(135deg, #81c784 0%, #4caf50 100%);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 15px rgba(129, 199, 132, 0.3);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.modal .animal-name {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.modal .animal-description {
+    display: block;
+    -webkit-line-clamp: unset;
+    line-clamp: unset;
+    overflow: visible;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.animal-facts {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 15px;
+    margin-top: 1rem;
+}
+
+.animal-facts h3 {
+    color: #2e7d32;
+    margin-bottom: 1rem;
+}
+
+.fact-item {
+    margin-bottom: 0.5rem;
+    padding: 0.5rem;
+    background: white;
+    border-radius: 10px;
+    border-left: 4px solid #4caf50;
+}
+
+/* No results message */
+.no-results {
+    text-align: center;
+    padding: 3rem;
+    color: #666;
+    font-size: 1.2rem;
+}
+
+.no-results h3 {
+    color: #2e7d32;
+    margin-bottom: 1rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .filter-container {
+        justify-content: center;
+        gap: 0.5rem;
+    }
+    
+    .random-btn {
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+    
+    .animal-grid {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+    }
+    
+    .modal-content {
+        margin: 10% auto;
+        width: 95%;
+        padding: 1.5rem;
+    }
+}
+
+/* Fun animations for kids */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+.animal-card:active {
+    animation: bounce 0.6s ease;
+}
